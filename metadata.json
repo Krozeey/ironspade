@@ -1,0 +1,6 @@
+{
+  "name": "Ace of Spades",
+  "description": "Classic voxel first-person shooter with destructible terrain, block building, real-time multiplayer servers, CTF, and Territory Control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
